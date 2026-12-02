@@ -50,12 +50,12 @@ Fokus pengembangan desain produk, konversi web, dan rekayasa UI.
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 2, 2026: pushed 1 commit to [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
+- Dec 2, 2026: opened pull request [#1](https://github.com/akramjunaidi/Analisis-Numerik) in [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
+- Dec 2, 2026: merged pull request [#1](https://github.com/akramjunaidi/Analisis-Numerik) in [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
 - Nov 26, 2026: pushed 1 commit to [akramjunaidi/Pemrograman-Web](https://github.com/akramjunaidi/Pemrograman-Web).
 - Nov 24, 2026: pushed 1 commit to [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
 - Nov 22, 2026: pushed 1 commit to [akramjunaidi/Pemrograman-Web](https://github.com/akramjunaidi/Pemrograman-Web).
-- Nov 21, 2026: pushed 1 commit to [akramjunaidi/Teknologi-Basis-Data](https://github.com/akramjunaidi/Teknologi-Basis-Data).
-- Nov 19, 2026: created a branch in [akramjunaidi/AI-Assistant](https://github.com/akramjunaidi/AI-Assistant).
-- Nov 18, 2026: pushed 1 commit to [akramjunaidi/Pemrograman-Web](https://github.com/akramjunaidi/Pemrograman-Web).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
