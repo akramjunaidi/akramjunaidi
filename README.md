@@ -52,10 +52,10 @@ Fokus pengembangan desain produk, konversi web, dan rekayasa UI.
 <!-- AUTO:ACTIVITY:START -->
 - Dec 2, 2026: pushed 1 commit to [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
 - Dec 2, 2026: created a branch in [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
-- Dec 2, 2026: pushed 1 commit to [akramjunaidi/Pemrograman-Web](https://github.com/akramjunaidi/Pemrograman-Web).
+- Dec 2, 2026: pushed 1 commit to [ldmi-alfajr-uinmataram/Pemrograman-Web](https://github.com/ldmi-alfajr-uinmataram/Pemrograman-Web).
 - Dec 2, 2026: opened pull request [#1](https://github.com/akramjunaidi/Analisis-Numerik) in [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
 - Dec 2, 2026: merged pull request [#1](https://github.com/akramjunaidi/Analisis-Numerik) in [akramjunaidi/Analisis-Numerik](https://github.com/akramjunaidi/Analisis-Numerik).
-- Nov 26, 2026: pushed 1 commit to [akramjunaidi/Pemrograman-Web](https://github.com/akramjunaidi/Pemrograman-Web).
+- Nov 26, 2026: pushed 1 commit to [ldmi-alfajr-uinmataram/Pemrograman-Web](https://github.com/ldmi-alfajr-uinmataram/Pemrograman-Web).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
